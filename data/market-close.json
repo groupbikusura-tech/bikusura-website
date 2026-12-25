@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T17:26:14.434147+00:00",
+  "updated_at_utc": "2026-12-25T17:23:31.038812+00:00",
   "source": "Yahoo Finance chart data",
   "indices": {
     "nifty50": {
@@ -12,10 +12,10 @@
     },
     "sensex": {
       "symbol": "^BSESN",
-      "value": 82141.19,
+      "value": 82179.2,
       "previous_close": 82965.33,
-      "change": -824.14,
-      "change_pct": -0.99,
+      "change": -786.12,
+      "change_pct": -0.95,
       "session_date": "2026-12-24"
     },
     "banknifty": {
@@ -28,10 +28,10 @@
     },
     "indiavix": {
       "symbol": "^INDIAVIX",
-      "value": 12.65,
+      "value": 12.66,
       "previous_close": 13.07,
       "change": -0.41,
-      "change_pct": -3.18,
+      "change_pct": -3.14,
       "session_date": "2026-12-24"
     }
   }
