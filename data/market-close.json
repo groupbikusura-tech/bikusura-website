@@ -1,38 +1,38 @@
 {
-  "updated_at_utc": "2026-12-30T21:34:09.867289+00:00",
+  "updated_at_utc": "2026-12-31T18:08:44.017579+00:00",
   "source": "Yahoo Finance chart data",
   "indices": {
     "nifty50": {
       "symbol": "^NSEI",
-      "value": 25274.85,
-      "previous_close": 25390.65,
-      "change": -115.8,
-      "change_pct": -0.46,
-      "session_date": "2026-12-29"
+      "value": 25309.9,
+      "previous_close": 25078.65,
+      "change": 231.25,
+      "change_pct": 0.92,
+      "session_date": "2026-12-31"
     },
     "sensex": {
       "symbol": "^BSESN",
-      "value": 82181.98,
-      "previous_close": 82519.08,
-      "change": -337.1,
-      "change_pct": -0.41,
-      "session_date": "2026-12-29"
+      "value": 82115.24,
+      "previous_close": 81546.42,
+      "change": 568.82,
+      "change_pct": 0.7,
+      "session_date": "2026-12-31"
     },
     "banknifty": {
       "symbol": "^NSEBANK",
-      "value": 62849.75,
-      "previous_close": 63391.75,
-      "change": -542.0,
-      "change_pct": -0.86,
-      "session_date": "2026-12-29"
+      "value": 62959.55,
+      "previous_close": 62653.45,
+      "change": 306.1,
+      "change_pct": 0.49,
+      "session_date": "2026-12-31"
     },
     "indiavix": {
       "symbol": "^INDIAVIX",
-      "value": 13.1,
-      "previous_close": 12.95,
-      "change": 0.15,
-      "change_pct": 1.16,
-      "session_date": "2026-12-29"
+      "value": 13.39,
+      "previous_close": 13.39,
+      "change": -0.0,
+      "change_pct": -0.02,
+      "session_date": "2026-12-31"
     }
   }
 }
